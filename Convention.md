@@ -1,52 +1,53 @@
-## android convention
+# Android convention
 
 ### layout id 규칙
-ex)
-@+id/tv_login  
-@+id/et_password  
-@+id/btn_login  
+`@+id/tv_login`  
+`@+id/et_password`  
+`@+id/btn_login`
 
 _view 이름_
-  - TextView -> tv_
-  - ImageView -> iv_
-  - EditText -> et_
-  - Button, ImageButton -> btn_ 
-  - ConstraintLayout -> layout_
+  - TextView -> `tv_`
+  - ImageView -> `iv_`
+  - EditText -> `et_`
+  - Button, ImageButton -> `btn_` 
+  - ConstraintLayout -> `cl_`
+  - LinearLayout -> `ll_`
   - BottonNavitaionView -> bnv_
 
 ### layout 파일명
-
-`activity/fragment_기능` ex) activity_login, fragment_home  
-snake_case 적용한다.  
-activity_sign_in.xml, fragment_sign_up.xml, item_user.xml (리사이클러뷰 아이템 레이아웃은 “item_”로 시작!)  
+snake_case를 적용한다.  
+- activity_기능: `activity_login`
+- fragment_기능: `fragment_home`  
+- item_기능: `item_user`  
 
 ### drawable 파일명
 역시 xml 이기 때문에 snake_case를 적용한다. 자세한 내용은 아래를 참고한다.  
-icon은 “ic_” -> ic_error.xml  
-image는 “img_” -> img_default_user.png  
-shape는 “shape_” -> shape_border_radius10.xml  
-selector는 “selector_” -> selector_edittext_background.xml  
+- icon은 “ic_” -> `ic_error`
+- image는 “img_” -> `img_default_user`
+- shape는 “shape_” -> `shape_border_radius10`
+- selector는 “selector_” -> `selector_edittext_background`
 
 ### 아이콘 이름 규칙
 `ic_기능_모양`  
-1. 화살표 같은 경우는 ic_arrow_방향 ex) ic_back, ic_like  
+1. 화살표 같은 경우는 ic_arrow_방향 -> `ic_back`, `ic_like`  
 2. 선택 여부가 있는 아이콘은 ic_기능_모양과 ic_기능_모양_selected 로 구분  
 3. 색은 안넣어도 될 거 같습니다 왜냐 코드에서 tint로 변경 가능 각자 변경해서 쓰기 ....  
 
 
-
 ### 클래스 파일명
-UpperCamelCase 적용  
-MainActivity.kt, UserViewModel.kt, WriteFragment.kt, UserInfo.kt  
+UpperCamelCase 적용 하기 
+`MainActivity.kt`, `UserViewModel.kt`, `WriteFragment.kt`, `UserInfo.kt`
+
 ### 함수명
-동사형태로 작성하고, lowerCamelCase 적용  
-fun showList(), fun updateContacts()  
+동사형태로 작성하고, lowerCamelCase 적용하기  
+`fun showList()`, `fun updateContacts()`  
+
 ### 변수명
 명사형태로 작성하고, lowerCamelCase 적용  
-isEnd(Boolean 타입 제외), viewPagerAdapter  
+`isEnd`(Boolean 타입 제외), `viewPagerAdapter`  
 
 ### 더미데이터 이름 규칙
-`recyclerview 이름_숫자` ex)post_1, post_2
+`recyclerview 이름_숫자` -> `post_1`, `post_2`
 
 
 ### 코드 주석 규칙 (kt 파일에 사용)
@@ -57,7 +58,7 @@ isEnd(Boolean 타입 제외), viewPagerAdapter
 4. 자세하게 써주기  
 
 
-## Git convention
+# Git convention
 
 1. **Github Flow**
 1. 작은 기능 하나 구현 할 때 마다 커밋하기  
