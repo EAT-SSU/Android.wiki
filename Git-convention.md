@@ -6,6 +6,15 @@
 - production (=main =master)
 - hotfix
 
+## Process
+1. 새 브랜치 생성은 Develop을 기준으로 한다. 
+2. Feature 브랜치에서 작업을 신나게 한다. (Feat/login)
+3. 깃허브에서 Develop으로의 merge를 위해 PR을 생성한다.
+4. Develop <- Feature merge 
+5. 어느 정도 배포 할 때가 되었으면, Develop 브랜치를 기준으로 release 브랜치를 생성한다. (Release/1.1.12)
+6. Release 브랜치에서 버저닝과 QA를 진행한다.
+7. 깃허브에서 production <-release PR을 생성 후 merge 
+8. 터미널에서 Develop <- production 백 머지
 
 ## git-flow 참고 자료
 - https://techblog.woowahan.com/2553/
@@ -25,7 +34,7 @@
 
 브랜치를 새로 생성할 때에는 develop 브랜치를 기점으로 생성하기
 
-### Commit Message
+## Commit Message
 `작업유형: 작업내용` ex) add: login 파일 추가
 
 - 작업 유형
