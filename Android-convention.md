@@ -56,7 +56,7 @@ UpperCamelCase 적용 하기
 4. 자세하게 써주기  
 
 
-### 1. ViewModel 상태 관리 컨벤션
+### ViewModel 상태 관리 컨벤션
 
 UiState 구성 원칙
 - UI에서 관찰해야 하는 값만 UiState에 포함한다.
