@@ -18,3 +18,4 @@
 ## 다른 컨벤션 보러가기 
 - [Android convention 바로가기](https://github.com/EAT-SSU/Android/wiki/Android-convention)
 - [Git convention 바로가기](https://github.com/EAT-SSU/Android/wiki/Git-convention)
+- [Test convention 바로가기](https://github.com/EAT-SSU/Android/wiki/Test-convention)
